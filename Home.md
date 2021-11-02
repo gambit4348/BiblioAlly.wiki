@@ -15,10 +15,10 @@ can be considered to have a comprehensive support.
 
 The following sections will help you to understand how **BiblioAlly** can help you:
 
-1. The [FAQ](faq.md), that has some valuable questions and their answers;
-2. The general [Workflow](./assets/pages/workflow.md) of BiblioAlly, that exposes a usual way of using the features
+1. The [FAQ](https://github.com/gambit4348/BiblioAlly/wiki/FAQ), that has some valuable questions and their answers;
+2. The general [Workflow](https://github.com/gambit4348/BiblioAlly/wiki/Workflow) of BiblioAlly, that exposes a usual way of using the features
 3. resources;
-4. The BiblioAlly [Browser](./assets/pages/browser.md) is a Graphic User Interface (GUI) that presents some features 
+4. The BiblioAlly [Browser](https://github.com/gambit4348/BiblioAlly/wiki/Browser) is a Graphic User Interface (GUI) that presents some features 
 helpful during the process.
 
 ## Using BiblioAlly
