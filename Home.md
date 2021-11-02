@@ -26,16 +26,16 @@ helpful during the process.
 Below there are some use cases of **BiblioAlly**. They can be useful examples to show how to master the
 BiblioAlly API.
 
-1. [Creating a new](./assets/pages/use_case-create_new_catalog.md) BiblioAlly Catalog; 
-2. [Loading](./assets/pages/use_case-create_new_catalog.md) a BiblioAlly Catalog;
-3. Testing if a Catalog [is open or not](./assets/pages/use_case-catalog_is_open.md);
-4. [Closing](./assets/pages/use_case-close.md) a Catalog;
-5. [Importing](./assets/pages/use_case-importing_referentes.md) references into the BiblioAlly Catalog;
-6. Loading [documents by tags](./assets/pages/use_case-loading_by_tags.md);
-7. Loading [documents by attributes](./assets/pages/use_case-loading_by_attributes.md);
-8. [Updating](./assets/pages/use_case-updating.md) documents;
-9. Invoking the [Catalog Browser](./assets/pages/use_case-invoking_browser.md);
-10. Retrieving [document metadata](./assets/pages/use_case-retrieving_metadata.md);
-11. Converting documents to [Pandas DataFrames](./assets/pages/use_case-converting_to_pandas.md).
+1. [Creating a new](https://github.com/gambit4348/BiblioAlly/wiki/use_case-create_new_catalog) BiblioAlly Catalog; 
+2. [Loading](https://github.com/gambit4348/BiblioAlly/wiki/use_case-create_new_catalog) a BiblioAlly Catalog;
+3. Testing if a Catalog [is open or not](https://github.com/gambit4348/BiblioAlly/wiki/use_case-catalog_is_open);
+4. [Closing](https://github.com/gambit4348/BiblioAlly/wiki/use_case-close) a Catalog;
+5. [Importing](https://github.com/gambit4348/BiblioAlly/wiki/use_case-importing_referentes) references into the BiblioAlly Catalog;
+6. Loading [documents by tags](https://github.com/gambit4348/BiblioAlly/wiki/use_case-loading_by_tags);
+7. Loading [documents by attributes](https://github.com/gambit4348/BiblioAlly/wiki/use_case-loading_by_attributes);
+8. [Updating](https://github.com/gambit4348/BiblioAlly/wiki/use_case-updating) documents;
+9. Invoking the [Catalog Browser](https://github.com/gambit4348/BiblioAlly/wiki/use_case-invoking_browser);
+10. Retrieving [document metadata](https://github.com/gambit4348/BiblioAlly/wiki/use_case-retrieving_metadata);
+11. Converting documents to [Pandas DataFrames](https://github.com/gambit4348/BiblioAlly/wiki/use_case-converting_to_pandas).
 
 
