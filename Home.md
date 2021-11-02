@@ -36,6 +36,6 @@ BiblioAlly API.
 8. [Updating](https://github.com/gambit4348/BiblioAlly/wiki/use_case-updating) documents;
 9. Invoking the [Catalog Browser](Invoking-the-Catalog-Browser);
 10. Retrieving [document metadata](https://github.com/gambit4348/BiblioAlly/wiki/use_case-retrieving_metadata);
-11. Converting documents to [Pandas DataFrames](https://github.com/gambit4348/BiblioAlly/wiki/use_case-converting_to_pandas).
+11. Converting documents to [Pandas DataFrames](Converting-documents-to-Pandas-DataFrames).
 
 
