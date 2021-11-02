@@ -6,17 +6,17 @@ To understand what BiblioAlly is all about read the sections below.
 ## Getting started
 
 **BiblioAlly** is designed to support the Literature Review process usually conducted in scientific research. The ones that
-have already go throughout such a workflow knows how time-consuming and exhausting such a work can be.
+have already go throughout such a workflow know how time-consuming and exhausting such a work can be.
 
 The current state of **BiblioAlly** covers only a few steps of the process and certainly has a long way to go before it
-can be considered to have a comprehensive support.
+can be considered to give a comprehensive support.
 
 ## Understanding BiblioAlly
 
-The following sections will help you to understand how **BiblioAlly** can help you:
+The following sections will help to understand how **BiblioAlly** can be useful:
 
 1. The [FAQ](https://github.com/gambit4348/BiblioAlly/wiki/FAQ), that has some valuable questions and their answers;
-2. The general [Workflow](https://github.com/gambit4348/BiblioAlly/wiki/Workflow) of BiblioAlly, that exposes a usual way of using the features
+2. The general [Workflow](https://github.com/gambit4348/BiblioAlly/wiki/Workflow) of BiblioAlly, that exposes a usual way of using the featured
 3. resources;
 4. The BiblioAlly [Browser](https://github.com/gambit4348/BiblioAlly/wiki/Browser) is a Graphic User Interface (GUI) that presents some features 
 helpful during the process.
