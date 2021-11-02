@@ -29,7 +29,7 @@ BiblioAlly API.
 1. [Creating a new](https://github.com/gambit4348/BiblioAlly/wiki/use_case-create_new_catalog) BiblioAlly Catalog; 
 2. [Loading](https://github.com/gambit4348/BiblioAlly/wiki/use_case-create_new_catalog) a BiblioAlly Catalog;
 3. Testing if a Catalog [is open or not](https://github.com/gambit4348/BiblioAlly/wiki/use_case-catalog_is_open);
-4. [Closing](https://github.com/gambit4348/BiblioAlly/wiki/use_case-close) a Catalog;
+4. [Closing](Closing-a-Catalog) a Catalog;
 5. [Importing](https://github.com/gambit4348/BiblioAlly/wiki/use_case-importing_referentes) references into the BiblioAlly Catalog;
 6. Loading [documents by tags](https://github.com/gambit4348/BiblioAlly/wiki/use_case-loading_by_tags);
 7. Loading [documents by attributes](https://github.com/gambit4348/BiblioAlly/wiki/use_case-loading_by_attributes);
