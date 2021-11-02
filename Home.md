@@ -26,8 +26,8 @@ helpful during the process.
 Below there are some use cases of **BiblioAlly**. They can be useful examples to show how to master the
 BiblioAlly API.
 
-1. [Creating a new](https://github.com/gambit4348/BiblioAlly/wiki/use_case-create_new_catalog) BiblioAlly Catalog; 
-2. [Loading](https://github.com/gambit4348/BiblioAlly/wiki/use_case-create_new_catalog) a BiblioAlly Catalog;
+1. [Creating a new](Creating-a-new-BiblioAlly-Catalog) BiblioAlly Catalog; 
+2. [Loading](Creating-a-new-BiblioAlly-Catalog) a BiblioAlly Catalog;
 3. Testing if a Catalog [is open or not](https://github.com/gambit4348/BiblioAlly/wiki/use_case-catalog_is_open);
 4. [Closing](Closing-a-Catalog) a Catalog;
 5. [Importing](https://github.com/gambit4348/BiblioAlly/wiki/use_case-importing_referentes) references into the BiblioAlly Catalog;
