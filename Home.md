@@ -28,7 +28,7 @@ BiblioAlly API.
 
 1. [Creating a new](Creating-a-new-BiblioAlly-Catalog) BiblioAlly Catalog; 
 2. [Loading](Creating-a-new-BiblioAlly-Catalog) a BiblioAlly Catalog;
-3. Testing if a Catalog [is open or not](https://github.com/gambit4348/BiblioAlly/wiki/use_case-catalog_is_open);
+3. Testing if a Catalog [is open or not](Testing-if-a-Catalog-is-open-or-not);
 4. [Closing](Closing-a-Catalog) a Catalog;
 5. [Importing](Importing-references-into-the-BiblioAlly-Catalog) references into the BiblioAlly Catalog;
 6. Loading [documents by tags](Loading-documents-by-tags);
