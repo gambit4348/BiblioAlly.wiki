@@ -26,5 +26,5 @@ and keywords that are useful during the shallow screening phase;
 Besides the main window, the Browser shows a pop-up dialog to let the user add a new rejection
 reason and another is showed to allow the user choosing the reasons to filter the documents.
 
-The Browser is invoked by some simple [lines of Python code](use_case-invoking_browser.md).
+The Browser is invoked by some simple [lines of Python code](Invoking-the-Catalog-Browser).
 
