@@ -1,3 +1,4 @@
+![BiblioAlly banner](https://github.com/gambit4348/BiblioAlly/blob/master/assets/images/BiblioAlly-banner.jpg)
 # Welcome to BiblioAlly
 
 To understand what BiblioAlly is all about read the sections below.
