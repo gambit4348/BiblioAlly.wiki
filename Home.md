@@ -31,8 +31,8 @@ BiblioAlly API.
 3. Testing if a Catalog [is open or not](https://github.com/gambit4348/BiblioAlly/wiki/use_case-catalog_is_open);
 4. [Closing](Closing-a-Catalog) a Catalog;
 5. [Importing](Importing-references-into-the-BiblioAlly-Catalog) references into the BiblioAlly Catalog;
-6. Loading [documents by tags](https://github.com/gambit4348/BiblioAlly/wiki/use_case-loading_by_tags);
-7. Loading [documents by attributes](https://github.com/gambit4348/BiblioAlly/wiki/use_case-loading_by_attributes);
+6. Loading [documents by tags](Loading-documents-by-tags);
+7. Loading [documents by attributes](Loading-documents-by-attributes);
 8. [Updating](https://github.com/gambit4348/BiblioAlly/wiki/use_case-updating) documents;
 9. Invoking the [Catalog Browser](Invoking-the-Catalog-Browser);
 10. Retrieving [document metadata](https://github.com/gambit4348/BiblioAlly/wiki/use_case-retrieving_metadata);
